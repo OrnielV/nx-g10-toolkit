@@ -1,0 +1,26 @@
+Copyright (c) 2026 Orniel Ventura. All rights reserved.
+
+NX G10 Platform Toolkit
+
+This repository and the website published from it (the "Site"), including its
+code, 3D models, illustrations, text, lessons, data compilation and design, are
+the original work of Orniel Ventura and are protected by copyright.
+
+You may open and use the Site in a web browser for your own reference.
+
+No other rights are granted. Without the author's prior written permission you
+may not copy, download for redistribution, re-host, mirror, frame, modify,
+translate, reverse engineer, de-obfuscate, extract, sell, or create derivative
+works from the Site or any part of it.
+
+The Site is an independent project. It is not an official Nutanix tool and is
+not built, supported or endorsed by Nutanix, Inc. Nutanix, NX and related marks
+are trademarks of Nutanix, Inc. Supermicro and related marks are trademarks of
+Super Micro Computer, Inc. Other names are the property of their owners.
+
+THE SITE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. Power, airflow,
+temperature and capacity figures are planning estimates; confirm them with
+Nutanix before you rely on them. In no event shall the author be liable for any
+claim, damages or other liability arising from the use of the Site.
+
+Permission requests: Orniel@nutanix.com
